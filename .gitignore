@@ -1,0 +1,8 @@
+# Fichiers sensibles
+connexion.php
+
+# Dossiers inutiles
+assets/images/profils/
+assets/videos/
+node_modules/
+*.log

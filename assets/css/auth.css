@@ -1,0 +1,114 @@
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: linear-gradient(135deg, #1B4D2E 0%, #0D2B1A 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.auth-box {
+    background: white;
+    border-radius: 16px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+}
+
+.auth-logo {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.auth-logo img {
+    width: 56px;
+    height: 56px;
+    margin-bottom: 0.8rem;
+}
+.auth-logo h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: #1B4D2E;
+}
+.auth-logo p {
+    font-size: 0.88rem;
+    color: #888;
+    margin-top: 0.3rem;
+}
+
+.form-group {
+    margin-bottom: 1.1rem;
+}
+.form-group label {
+    display: block;
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 0.4rem;
+}
+.form-group input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 2px solid #e8e8e8;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    color: #333;
+    outline: none;
+    transition: border-color 0.2s;
+}
+.form-group input:focus {
+    border-color: #1B4D2E;
+}
+
+.btn-auth {
+    display: block;
+    width: 100%;
+    background: #1B4D2E;
+    color: white;
+    border: none;
+    padding: 0.9rem;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 0.5rem;
+    transition: background 0.2s, transform 0.2s;
+}
+.btn-auth:hover {
+    background: #2D7A4A;
+    transform: translateY(-1px);
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.auth-footer p {
+    font-size: 0.85rem;
+    color: #888;
+}
+.auth-footer a {
+    color: #1B4D2E;
+    text-decoration: none;
+    font-weight: 500;
+}
+.auth-footer a:hover { text-decoration: underline; }
+
+.alert {
+    padding: 0.85rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.2rem;
+    font-size: 0.88rem;
+}
+.alert-success { background: #e8f5e9; color: #1B4D2E; border: 1px solid #a5d6a7; }
+.alert-error   { background: #ffeaea; color: #c62828; border: 1px solid #ef9a9a; }
